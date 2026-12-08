@@ -2,7 +2,7 @@
 
 Open-source, manufacturer-agnostic Windows tool that checks whether a system is fit to back up before a Veeam Agent for Microsoft Windows job, and gives an honest readiness verdict.
 
-> **Status: planning.** No implementation code yet. Stage 2 (research) is done; Stage 3 (feature inventory, workflow, risk register) is next.
+> **Status: planning.** No implementation code yet. Stage 2 (research) is done; Stage 3 (feature inventory, workflow, risk register) is drafted and awaiting review.
 
 A healthy Windows system is not proof that a backup will succeed or can be restored. This tool improves the odds and reports the risks. It never promises a good backup.
 
@@ -37,5 +37,6 @@ A failed or skipped critical check can never produce "Ready".
 
 - [docs/PROJECT-BRIEF.md](docs/PROJECT-BRIEF.md): the full project brief and staged working method
 - [docs/decisions/0001-stage-1-and-2-decisions.md](docs/decisions/0001-stage-1-and-2-decisions.md): decisions taken so far
-- [docs/research/](docs/research): Stage 2 research report and evidence matrix
+- [docs/research/stage-3-features-workflow-risks.md](docs/research/stage-3-features-workflow-risks.md): Stage 3 draft (feature inventory, workflow, risk register)
+- [docs/research/](docs/research): research reports
 - [CLAUDE.md](CLAUDE.md): working rules for Claude Code in this repo

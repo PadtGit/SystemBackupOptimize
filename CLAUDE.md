@@ -4,7 +4,7 @@ Windows pre-backup readiness tool for Veeam Agent for Microsoft Windows. Read `d
 
 ## Current state
 
-Planning only. Stages 1 and 2 of the brief are done. Next: Stage 3 (feature inventory, workflow, risk register), then Stage 4 (architecture), then Stage 5 (roadmap, tests, names, sources).
+Planning only. Stages 1 and 2 of the brief are done. Stage 3 (feature inventory, workflow, risk register) is drafted in `docs/research/stage-3-features-workflow-risks.md` and awaits the owner's review. Then Stage 4 (architecture), then Stage 5 (roadmap, tests, names, sources).
 
 - Work one stage at a time. Stop at the end of each stage and wait for the owner's "go".
 - **Do not write implementation code until Stage 5 is approved.** Short command examples used as evidence are fine.
